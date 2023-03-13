@@ -1,2 +1,0 @@
-# DrillsterBot - Wiki
-
