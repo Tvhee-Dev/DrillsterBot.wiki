@@ -35,3 +35,14 @@
 
 Notitie: Zorg dat je de map NOOIT verwijderd, dan verwijder je de extensie ook (je kunt wel het ZIP bestand verwijderen)!
 Als de browser klaagt dat "Ontwikkelaarsmodus" of "Developer mode" aanstaat, negeer het en laat het aanstaan! Anders functioneert DrillsterBot niet.
+
+# Updaten
+Als er een nieuwe versie beschikbaar komt moet je DrillsterBot opnieuw downloaden. Zorg dat DrillsterBot's modues op "OFF" staat en dus niet bezig is met een Drill.
+1. Ga naar de map waarin je de bestanden van de extensie hebt opgeslagen. Verwijder daarna alle bestanden in deze map.
+
+![image](https://user-images.githubusercontent.com/74914328/224575753-7ab4d00c-2f56-4a0b-b4ed-f5c4efc808ca.png)
+
+2. Volg de stappen 1, 2, 3, 4 en 5 van "Installatie".
+3. Zoek in de lijst naar "DrillsterBot" en druk op "Opnieuw laden".
+
+![image](https://user-images.githubusercontent.com/74914328/224575950-8cb4e506-90d8-4d6a-a393-29776ccd3812.png)
