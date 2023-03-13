@@ -1,2 +1,1 @@
-Welkom bij deze wiki! Rechts kan je bepaalde pagina's selecteren om te bekijken.
-
+Welkom bij de wiki van DrillsterBot! Rechts kan je bepaalde pagina's selecteren om te bekijken.
