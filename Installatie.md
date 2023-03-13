@@ -17,7 +17,7 @@
 
 ![image](https://user-images.githubusercontent.com/74914328/224574793-6ef75163-3438-4520-9942-cd7fa621dfd0.png)
 
-5. Open daarna je browser en ga je naar de pagina "extensies" (het puzzelstukje). De afbeeldingen kunnen verschillen als je bijvoorbeeld Chrome of Firefox gebruikt.
+5. Open daarna je browser en ga je naar de pagina "extensies" (het puzzelstukje). De afbeeldingen kunnen verschillen als je bijvoorbeeld Chrome of Edge gebruikt.
 
 ![image](https://user-images.githubusercontent.com/74914328/224575010-8e0e65a3-8538-4483-8918-743c909c3da7.png)
 
