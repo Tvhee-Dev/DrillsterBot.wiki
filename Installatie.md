@@ -1,4 +1,4 @@
-# Installatie
+# Downloaden
 1. Druk op "Code" en daarna op "Download ZIP".
 
 ![image](https://user-images.githubusercontent.com/74914328/224574386-1c7bf4d8-6f8a-46b8-8fa7-df24f621e7cf.png)
