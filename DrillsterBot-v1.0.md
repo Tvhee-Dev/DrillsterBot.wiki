@@ -53,7 +53,7 @@ Als er een nieuwe versie beschikbaar komt moet je DrillsterBot opnieuw downloade
 
 ![image](https://user-images.githubusercontent.com/74914328/224575950-8cb4e506-90d8-4d6a-a393-29776ccd3812.png)
 
-# Handleiding
+# Starten
 DrillsterBot is eenvoudig in gebruik.
 
 Op het icoontje staat "OFF", "ON" of (zelden) "RLD".
@@ -63,7 +63,6 @@ Op het icoontje staat "OFF", "ON" of (zelden) "RLD".
 
 CTRL + I (of Command + I) is de start / stop sneltoets. Lees verder voor het gebruik hiervan.
 
-# Starten
 Ga naar https://www.drillster.com/user/repertoire en zorg dat je ingelogd bent. Dan heb je de volgende opties:
 1. je wilt een specifieke Drill doen. Navigeer naar de Drill en druk op "start". Als de Drill geladen is, druk dan op CTRL + I (voor Mac Command + I).
 
