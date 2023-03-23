@@ -2,9 +2,12 @@
 Dit stappenplan is gebaseerd op Edge, dus de afbeeldigen kunnen afwijken voor Chrome.
 Na het downloaden moet je af en toe deze GitHub pagina checken voor nieuwere code.
 
-[Downloaden](#downloaden), [Updaten](#updaten) of [Instellen](#instellen)
+[Downloaden](#downloaden) of [Handleiding](#handleiding)
 
 # Downloaden
+Deze handleiding beschrijft hoe je de Chrome extensie op je computer installeert
+
+## Installatie
 1. Druk op "Code" en daarna op "Download ZIP".
 
 ![image](https://user-images.githubusercontent.com/74914328/224574386-1c7bf4d8-6f8a-46b8-8fa7-df24f621e7cf.png)
@@ -42,7 +45,7 @@ Na het downloaden moet je af en toe deze GitHub pagina checken voor nieuwere cod
 Notitie: Zorg dat je de map NOOIT verwijdert, dan verwijder je de extensie ook (je kunt wel het ZIP bestand wel verwijderen)!
 Als de browser klaagt dat "Ontwikkelaarsmodus" of "Developer mode" aanstaat, negeer het en laat het aanstaan! Anders functioneert DrillsterBot niet.
 
-# Updaten
+## Updaten
 Als er een nieuwe versie beschikbaar komt moet je DrillsterBot opnieuw downloaden. Zorg dat DrillsterBot's modues op "OFF" staat en dus niet bezig is met een Drill.
 1. Ga naar de map waarin je de bestanden van de extensie hebt opgeslagen. Verwijder daarna alle bestanden in deze map.
 
@@ -53,9 +56,10 @@ Als er een nieuwe versie beschikbaar komt moet je DrillsterBot opnieuw downloade
 
 ![image](https://user-images.githubusercontent.com/74914328/224575950-8cb4e506-90d8-4d6a-a393-29776ccd3812.png)
 
-# Starten
-DrillsterBot is eenvoudig in gebruik.
+# Handleiding
+DrillsterBot is eenvoudig in het gebruik.
 
+## Starten
 Op het icoontje staat "OFF", "ON" of (zelden) "RLD".
 "OFF" = DrillsterBot is nu niet bezig met een Drill.
 "ON" = DrillsterBot is nu bezig met (een) Drill(s).
@@ -76,7 +80,7 @@ Als je een volledige "Cursus" wilt doen, dan hoef je deze niet uit te klappen en
 Notitie: Het kan een paar seconden duren voordat DrillsterBot start na het indrukken van CTRL + I (of Command + I).
 Dit komt omdat de Drills nog geladen moeten worden en dat duurt gemiddeld 10 seconden.
 
-# Instellen
+## Instellen
 Als je op het extensie-icoontje klikt kan je de instellingen veranderen.
 
 ![image](https://user-images.githubusercontent.com/74914328/224572962-b28a5d98-37ef-449e-921a-ca4eba3aa528.png)
