@@ -8,9 +8,7 @@ Na het downloaden moet je af en toe deze GitHub pagina checken voor nieuwere cod
 Deze handleiding beschrijft hoe je de Chrome extensie op je computer installeert
 
 ## Installatie
-1. Druk op "Code" en daarna op "Download ZIP".
-
-![image](https://user-images.githubusercontent.com/74914328/224574386-1c7bf4d8-6f8a-46b8-8fa7-df24f621e7cf.png)
+1. Ga naar https://github.com/Tvhee-Dev/DrillsterBot/archive/refs/tags/v1.0.0.zip.
 
 2. Zorg dat je het ZIP bestand ergens op een veilige plek op je PC opslaat.
 
