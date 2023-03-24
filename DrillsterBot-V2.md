@@ -1,11 +1,13 @@
-Please note that v2 is still in development and may include bugs.
-If you find one, let us know!
+V2 is even easier to use!
 
-## Install instructions
-1. Go to https://github.com/Tvhee-Dev/DrillsterBot/releases/latest
-2. Click on DrillsterBot-v2.x.x.exe
+# Downloaden
+1. Ga naar https://github.com/Tvhee-Dev/DrillsterBot/releases/latest.
+2. Klik op DrillsterBot-v2.x.x.exe en sla dit bestand op op een veilige locatie.
 
-    ![Step 2](readme/Step2.png?raw=true)
-3. Run DrillsterBot-v2.x.x.exe
+![image](https://user-images.githubusercontent.com/74914328/227510050-efb534d5-ab40-43b1-9ac0-46025d21cc5f.png)
 
-   Make sure you don't delete the "wordlists" file, doing this will result in the bot having to re-learn all your drills
+3. Start DrillsterBot-v2.x.x.exe.
+
+## Notities
+1. **Verander de naam van het bestand nooit!** Anders werkt de auto-updater niet.
+2. **Verwijder wordlists.json nooit!** Dit bestand bevat alle woorden. Anders moeten alle woorden weer opnieuw geleerd worden, dat duurt langer.
