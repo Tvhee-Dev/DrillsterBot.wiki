@@ -71,7 +71,7 @@ If you click on the extension icon you can change the settings.
 
 Then the settings menu shows up. You can change the following settings:
 
-1. If "Woordenlijkst opslaan" is selected, all wordlists will be saved automatically. If you restart your browser, DrillsterBot doesn't have to learn the words again.
+1. If "Woordenlijst opslaan" is selected, all wordlists will be saved automatically. If you restart your browser, DrillsterBot doesn't have to learn the words again.
 2. If "Automatisch afsluiten" is selected, the tab with Drillster on it will be automatically closed if DrillsterBot has finished with a score of 100%.
 3. The "Foutmarge" indicates how many words should intentionally be put in wrongly. 25% is recommended to prevent linear graphs.
 4. The "Antwoord interval" shows how long DrillsterBot has to wait until it gives the answer. A maximum of 1000 ms (1 s) is allowed.
@@ -81,5 +81,5 @@ Then the settings menu shows up. You can change the following settings:
 
 ![image](https://user-images.githubusercontent.com/74914328/224572616-99f85798-0314-4019-89c0-eebf5c69dfa7.png)
 
-- It could take a little time before DrillsterBot starts, after pressing CTRL + I (Mac: Command + I). This is caused by the slow loading Drillster site and the average load time takes 10 seconds.
-- If you set the "foutmarge" while DrillsterBot is still busy with a Drill, then DrillsterBot has to update it. Updating takes an x amount of flaws right after each other. When one correct answer has been given, the process has been finished.
+- It could take a little time before DrillsterBot starts after pressing CTRL + I (Mac: Command + I). This is caused by the slow loading Drillster site and the average load time takes 10 seconds.
+- If you set the "foutmarge" while DrillsterBot is busy with a Drill, then DrillsterBot has to update it. Updating takes an x amount of flaws right after each other. When one correct answer has been given, the process has been finished.
