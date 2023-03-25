@@ -1,6 +1,6 @@
-Welkom bij de wiki van DrillsterBot! Rechts kan je bepaalde pagina's selecteren om te bekijken.
+Welcome to the wiki of DrillsterBot! At the sidebar (right side) you can select the page(s) you would like to view.
 ***
 
-DrillsterBot-v1 is de Chrome extensie. Status: **Word niet meer ondersteund**.
+DrillsterBot-v1 is the Chromium-based extension. State: **Not supported anymore**.
 
-DrillsterBot-v2 is een Python script. Status: **Word ondersteund en blijft updates krijgen**
+DrillsterBot-v2 is a Python script. Status: **Supported and keeps getting updates**
