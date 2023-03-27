@@ -9,5 +9,5 @@ V2 is even easier to use!
 3. Start DrillsterBot-v2.x.x.exe.
 
 ## Notes
-1. **Do never change the name of the file!** Otherwise the auto-updating feature will not work.
+1. **Never change the name of the exe!** Otherwise the auto-updating feature will not work.
 2. **Never remove wordlists.json!** This file contains all words DrillsterBot has learned. Otherwise, DrillsterBot has to learn all words again, this slows the process down.
