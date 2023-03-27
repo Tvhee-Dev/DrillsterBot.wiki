@@ -1,6 +1,6 @@
 V2 is even easier to use!
 
-# Downloaden
+# Downloading
 1. Download [here](https://github.com/Tvhee-Dev/DrillsterBot/releases/latest).
 2. Click on DrillsterBot-v2.x.x.exe and store this file in a safe location.
 
