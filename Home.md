@@ -3,4 +3,6 @@ Welcome to the wiki of DrillsterBot! At the sidebar (right side) you can select 
 
 DrillsterBot-v1 is the Chromium-based extension. State: **Not supported anymore**.
 
-DrillsterBot-v2 is a Python script. Status: **Supported and keeps getting updates**.
+DrillsterBot-v2 is a Python script. Status: **Not supported anymore**.
+
+DrillsterBot-v3 is a Java application. Status **Supported and keeps getting updates**.
